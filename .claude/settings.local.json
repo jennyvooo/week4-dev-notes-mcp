@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "my-first-mcp"
+  ],
+  "enableAllProjectMcpServers": true
+}
